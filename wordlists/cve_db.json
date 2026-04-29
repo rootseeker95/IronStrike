@@ -1,0 +1,490 @@
+{
+  "Apache httpd": {
+    "2.4.41": [
+      {"id": "CVE-2020-11984", "cvss": 9.8, "severity": "CRITICAL", "title": "Buffer overflow in mod_proxy_uwsgi in Apache 2.4.32-2.4.44", "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11984"}
+    ],
+    "2.4.46": [
+      {"id": "CVE-2021-26691", "cvss": 9.8, "severity": "CRITICAL", "title": "Heap overflow in mod_session in Apache 2.4.0 to 2.4.46", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-26691"}
+    ],
+    "2.4.48": [
+      {"id": "CVE-2021-40438", "cvss": 9.0, "severity": "CRITICAL", "title": "SSRF via mod_proxy in Apache 2.4.48 and earlier", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-40438"}
+    ],
+    "2.4.49": [
+      {"id": "CVE-2021-41773", "cvss": 9.8, "severity": "CRITICAL", "title": "Path traversal and RCE via mod_cgi in Apache 2.4.49", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773"},
+      {"id": "CVE-2021-42013", "cvss": 9.8, "severity": "CRITICAL", "title": "Path traversal bypass via URL encoding in Apache 2.4.49-2.4.50", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"},
+      {"id": "CVE-2021-40438", "cvss": 9.0, "severity": "CRITICAL", "title": "SSRF via mod_proxy in Apache 2.4.48 and earlier", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-40438"}
+    ],
+    "2.4.50": [
+      {"id": "CVE-2021-42013", "cvss": 9.8, "severity": "CRITICAL", "title": "Path traversal bypass via URL encoding in Apache 2.4.49-2.4.50", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"},
+      {"id": "CVE-2021-40438", "cvss": 9.0, "severity": "CRITICAL", "title": "SSRF via mod_proxy in Apache 2.4.48 and earlier", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-40438"}
+    ]
+  },
+  "Apache Tomcat": {
+    "9.0.0": [
+      {"id": "CVE-2022-34305", "cvss": 6.1, "severity": "MEDIUM", "title": "XSS in the examples web application of Apache Tomcat 9.0 and 10.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-34305"},
+      {"id": "CVE-2023-41080", "cvss": 6.1, "severity": "MEDIUM", "title": "Open redirect attack via FORM authentication in Apache Tomcat", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41080"}
+    ],
+    "9.0": [
+      {"id": "CVE-2022-34305", "cvss": 6.1, "severity": "MEDIUM", "title": "XSS in the examples web application of Apache Tomcat 9.0 and 10.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-34305"},
+      {"id": "CVE-2023-41080", "cvss": 6.1, "severity": "MEDIUM", "title": "Open redirect attack via FORM authentication in Apache Tomcat", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41080"}
+    ],
+    "10.0": [
+      {"id": "CVE-2022-34305", "cvss": 6.1, "severity": "MEDIUM", "title": "XSS in the examples web application of Apache Tomcat 9.0 and 10.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-34305"},
+      {"id": "CVE-2023-41080", "cvss": 6.1, "severity": "MEDIUM", "title": "Open redirect attack via FORM authentication in Apache Tomcat", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41080"}
+    ],
+    "10.1": [
+      {"id": "CVE-2023-41080", "cvss": 6.1, "severity": "MEDIUM", "title": "Open redirect attack via FORM authentication in Apache Tomcat", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-41080"},
+      {"id": "CVE-2024-21733", "cvss": 5.3, "severity": "MEDIUM", "title": "Partial HTTP/2 request body disclosure via error response in Apache Tomcat", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21733"}
+    ],
+    "11.0.0": [
+      {"id": "CVE-2024-56337", "cvss": 9.8, "severity": "CRITICAL", "title": "Partial PUT RCE due to incomplete fix for CVE-2025-24813 in Apache Tomcat 11.0.0-M1 through 11.0.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-56337"}
+    ]
+  },
+  "curl": {
+    "7.84": [
+      {"id": "CVE-2022-35252", "cvss": 3.7, "severity": "LOW", "title": "Incorrect handling of control codes in cookie injection allows session fixation in curl", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-35252"}
+    ],
+    "8.0": [
+      {"id": "CVE-2023-27533", "cvss": 8.8, "severity": "HIGH", "title": "TELNET option IAC injection allows RCE via crafted server response in curl", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27533"},
+      {"id": "CVE-2023-27538", "cvss": 5.5, "severity": "MEDIUM", "title": "SSH connection reuse bypass of host key check via reuse of wrong connection in curl", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27538"}
+    ],
+    "8.3": [
+      {"id": "CVE-2023-38545", "cvss": 9.8, "severity": "CRITICAL", "title": "Heap buffer overflow in SOCKS5 proxy handshake allows RCE in curl 7.69.0-8.3.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-38545"}
+    ],
+    "8.6": [
+      {"id": "CVE-2024-2004", "cvss": 3.7, "severity": "LOW", "title": "Usage of disabled protocol in curl allows protocol flag bypass", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-2004"}
+    ]
+  },
+  "Docker Engine": {
+    "24.0": [
+      {"id": "CVE-2024-21626", "cvss": 8.6, "severity": "HIGH", "title": "Leaky vessels: container escape via working directory manipulation in runc 1.1.11", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21626"}
+    ],
+    "25.0": [
+      {"id": "CVE-2024-21626", "cvss": 8.6, "severity": "HIGH", "title": "Leaky vessels: container escape via runc working directory fd leak", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-21626"}
+    ],
+    "26.0": [
+      {"id": "CVE-2024-29018", "cvss": 8.7, "severity": "HIGH", "title": "Moby external DNS requests bypass internal network restrictions allowing SSRF", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-29018"}
+    ]
+  },
+  "Drupal": {
+    "9.3": [
+      {"id": "CVE-2022-25270", "cvss": 8.8, "severity": "HIGH", "title": "Drupal Quick Edit module CSRF vulnerability allows privilege escalation", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25270"}
+    ],
+    "9.4": [
+      {"id": "CVE-2022-25270", "cvss": 8.8, "severity": "HIGH", "title": "Drupal Quick Edit module CSRF vulnerability allows privilege escalation", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-25270"},
+      {"id": "CVE-2023-31250", "cvss": 8.0, "severity": "HIGH", "title": "Drupal file download access controls bypass via crafted URL", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31250"}
+    ],
+    "9.5": [
+      {"id": "CVE-2023-31250", "cvss": 8.0, "severity": "HIGH", "title": "Drupal file download access controls bypass via crafted URL", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31250"}
+    ],
+    "10.0": [
+      {"id": "CVE-2023-31250", "cvss": 8.0, "severity": "HIGH", "title": "Drupal file download access controls bypass via crafted URL", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31250"}
+    ],
+    "10.2": [
+      {"id": "CVE-2024-13447", "cvss": 7.5, "severity": "HIGH", "title": "Cross-site scripting in Comment module via node titles in Drupal 10.2", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-13447"}
+    ]
+  },
+  "Elasticsearch": {
+    "6.8": [
+      {"id": "CVE-2021-22145", "cvss": 6.5, "severity": "MEDIUM", "title": "Elasticsearch sensitive information disclosure via error messages", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22145"}
+    ],
+    "7.0": [
+      {"id": "CVE-2021-22145", "cvss": 6.5, "severity": "MEDIUM", "title": "Elasticsearch sensitive information disclosure via error messages", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22145"}
+    ],
+    "7.1": [
+      {"id": "CVE-2021-22145", "cvss": 6.5, "severity": "MEDIUM", "title": "Elasticsearch sensitive information disclosure via error messages", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22145"}
+    ],
+    "7.13": [
+      {"id": "CVE-2021-22145", "cvss": 6.5, "severity": "MEDIUM", "title": "Elasticsearch sensitive information disclosure via error messages", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-22145"}
+    ],
+    "8.0": [
+      {"id": "CVE-2023-31419", "cvss": 7.5, "severity": "HIGH", "title": "Stack overflow when parsing deeply nested boolean query leads to DoS in Elasticsearch 8.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-31419"}
+    ],
+    "8.9": [
+      {"id": "CVE-2023-46672", "cvss": 5.5, "severity": "MEDIUM", "title": "API key credentials logged in plaintext in audit log in Elasticsearch 8.9.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-46672"}
+    ]
+  },
+  "GitLab CE/EE": {
+    "16.0": [
+      {"id": "CVE-2023-2825", "cvss": 10.0, "severity": "CRITICAL", "title": "Path traversal in GitLab 16.0.0 allows unauthenticated arbitrary file read", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2825"}
+    ],
+    "16.6": [
+      {"id": "CVE-2023-7028", "cvss": 10.0, "severity": "CRITICAL", "title": "Account takeover via password reset email to unverified secondary address in GitLab", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-7028"}
+    ],
+    "16.9": [
+      {"id": "CVE-2024-0402", "cvss": 9.9, "severity": "CRITICAL", "title": "Arbitrary file write via workspace creation feature in GitLab 16.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0402"}
+    ]
+  },
+  "Grafana": {
+    "8.0": [
+      {"id": "CVE-2021-43798", "cvss": 7.5, "severity": "HIGH", "title": "Path traversal allows unauthenticated arbitrary file read via plugin endpoint in Grafana 8.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-43798"}
+    ],
+    "9.0": [
+      {"id": "CVE-2022-31097", "cvss": 7.3, "severity": "HIGH", "title": "Stored XSS via unified alerting endpoint in Grafana 9.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31097"}
+    ],
+    "10.0": [
+      {"id": "CVE-2023-3128", "cvss": 9.4, "severity": "CRITICAL", "title": "Authentication bypass via Azure AD OAuth misconfiguration in Grafana 10.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3128"}
+    ],
+    "10.4": [
+      {"id": "CVE-2024-1313", "cvss": 6.5, "severity": "MEDIUM", "title": "Broken access control allows authenticated user to delete snapshots created by others in Grafana 10.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1313"}
+    ]
+  },
+  "HashiCorp Vault": {
+    "1.12": [
+      {"id": "CVE-2023-0620", "cvss": 6.5, "severity": "MEDIUM", "title": "SQL injection via PostgreSQL database secrets engine usernames in Vault 1.12", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0620"}
+    ],
+    "1.15": [
+      {"id": "CVE-2023-6337", "cvss": 7.5, "severity": "HIGH", "title": "Unauthenticated denial of service via multi-factor authentication in Vault 1.15", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6337"}
+    ],
+    "1.16": [
+      {"id": "CVE-2024-2660", "cvss": 6.4, "severity": "MEDIUM", "title": "TLS certificate auth bypass via OCSP revocation check failure in Vault 1.16", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-2660"}
+    ]
+  },
+  "Jenkins": {
+    "2.319": [
+      {"id": "CVE-2022-0538", "cvss": 7.5, "severity": "HIGH", "title": "ReDoS in job name parsing allows unauthenticated DoS in Jenkins 2.319.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0538"}
+    ],
+    "2.361": [
+      {"id": "CVE-2023-27898", "cvss": 9.6, "severity": "CRITICAL", "title": "XSS in Jenkins update center allows code execution against the Jenkins server", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27898"},
+      {"id": "CVE-2023-27905", "cvss": 8.8, "severity": "HIGH", "title": "Arbitrary file read via crafted plugin in Jenkins update-center2", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-27905"}
+    ],
+    "2.441": [
+      {"id": "CVE-2024-23897", "cvss": 9.8, "severity": "CRITICAL", "title": "Arbitrary file read via CLI command parser allows unauthenticated RCE in Jenkins 2.441", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-23897"}
+    ]
+  },
+  "Keycloak": {
+    "21.0": [
+      {"id": "CVE-2023-1664", "cvss": 6.5, "severity": "MEDIUM", "title": "Improper certificate validation when mTLS enabled for non-mutual TLS flows in Keycloak 21", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-1664"}
+    ],
+    "22.0": [
+      {"id": "CVE-2023-6291", "cvss": 7.1, "severity": "HIGH", "title": "Redirect URI validation bypass via wildcard in Keycloak 22 allows open redirect", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-6291"}
+    ],
+    "24.0": [
+      {"id": "CVE-2024-1132", "cvss": 8.1, "severity": "HIGH", "title": "Path traversal in redirect URI validation allows account takeover in Keycloak 24", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-1132"}
+    ]
+  },
+  "Kubernetes": {
+    "1.25": [
+      {"id": "CVE-2023-2727", "cvss": 6.5, "severity": "MEDIUM", "title": "Bypass of imagePolicyWebhook admission plugin via ephemeral containers in Kubernetes 1.25", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2727"},
+      {"id": "CVE-2023-2728", "cvss": 6.5, "severity": "MEDIUM", "title": "Bypass of ServiceAccount token volume projection via ephemeral containers in Kubernetes 1.25", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2728"}
+    ],
+    "1.27": [
+      {"id": "CVE-2023-3676", "cvss": 8.8, "severity": "HIGH", "title": "Windows node privilege escalation via hostPath volume mount in Kubernetes 1.27", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-3676"}
+    ],
+    "1.29": [
+      {"id": "CVE-2024-0793", "cvss": 7.5, "severity": "HIGH", "title": "kube-controller-manager crash via malformed CEL admission plugin policy in Kubernetes 1.29", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0793"}
+    ]
+  },
+  "Log4j": {
+    "2.14.1": [
+      {"id": "CVE-2021-44228", "cvss": 10.0, "severity": "CRITICAL", "title": "Log4Shell: JNDI injection via logged attacker-controlled string allows unauthenticated RCE in Log4j 2.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228"},
+      {"id": "CVE-2021-45046", "cvss": 9.0, "severity": "CRITICAL", "title": "Incomplete fix for Log4Shell: context lookup pattern allows RCE in non-default configs", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45046"}
+    ],
+    "2.15.0": [
+      {"id": "CVE-2021-45046", "cvss": 9.0, "severity": "CRITICAL", "title": "Incomplete fix for Log4Shell: context lookup pattern allows RCE in non-default configs", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45046"},
+      {"id": "CVE-2021-45105", "cvss": 7.5, "severity": "HIGH", "title": "Log4j2 infinite recursion in self-referential lookups causes DoS", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45105"}
+    ],
+    "2.16.0": [
+      {"id": "CVE-2021-45105", "cvss": 7.5, "severity": "HIGH", "title": "Log4j2 infinite recursion in self-referential lookups causes DoS", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-45105"},
+      {"id": "CVE-2021-44832", "cvss": 6.6, "severity": "MEDIUM", "title": "Attacker with config write access can execute RCE via JDBC Appender with malicious data source in Log4j2", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44832"}
+    ]
+  },
+  "MariaDB": {
+    "10.3": [
+      {"id": "CVE-2021-46659", "cvss": 5.5, "severity": "MEDIUM", "title": "MariaDB Server 10.3 before 10.3.34 allows DoS", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-46659"}
+    ],
+    "10.4": [
+      {"id": "CVE-2021-46659", "cvss": 5.5, "severity": "MEDIUM", "title": "MariaDB Server 10.4 before 10.4.24 allows DoS", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-46659"}
+    ],
+    "10.5": [
+      {"id": "CVE-2022-27376", "cvss": 7.5, "severity": "HIGH", "title": "MariaDB Server DoS via Item_args::walk function", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27376"},
+      {"id": "CVE-2022-27383", "cvss": 7.5, "severity": "HIGH", "title": "MariaDB Server DoS via my_decimal::operator= function", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27383"}
+    ],
+    "10.6": [
+      {"id": "CVE-2022-27376", "cvss": 7.5, "severity": "HIGH", "title": "MariaDB Server DoS via Item_args::walk function", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27376"},
+      {"id": "CVE-2022-27383", "cvss": 7.5, "severity": "HIGH", "title": "MariaDB Server DoS via my_decimal::operator= function", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27383"}
+    ],
+    "10.7": [
+      {"id": "CVE-2022-27376", "cvss": 7.5, "severity": "HIGH", "title": "MariaDB Server DoS via Item_args::walk function", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-27376"}
+    ]
+  },
+  "MongoDB": {
+    "4.0": [
+      {"id": "CVE-2021-20322", "cvss": 7.4, "severity": "HIGH", "title": "ICMP source quench message handling allows route injection attack", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20322"}
+    ],
+    "4.2": [
+      {"id": "CVE-2021-20322", "cvss": 7.4, "severity": "HIGH", "title": "ICMP source quench message handling allows route injection attack", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20322"}
+    ],
+    "4.4": [
+      {"id": "CVE-2021-20322", "cvss": 7.4, "severity": "HIGH", "title": "ICMP source quench message handling allows route injection attack", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-20322"}
+    ],
+    "5.0": [
+      {"id": "CVE-2021-32036", "cvss": 6.5, "severity": "MEDIUM", "title": "Authenticated user can cause denial of service via specially crafted aggregation pipeline in MongoDB 5.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-32036"}
+    ]
+  },
+  "MySQL": {
+    "5.7": [
+      {"id": "CVE-2022-21245", "cvss": 4.9, "severity": "MEDIUM", "title": "MySQL Server privilege escalation via mysqldump component", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21245"}
+    ],
+    "5.7.40": [
+      {"id": "CVE-2022-21245", "cvss": 4.9, "severity": "MEDIUM", "title": "MySQL Server privilege escalation via mysqldump component", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21245"}
+    ],
+    "5.7.41": [
+      {"id": "CVE-2022-21245", "cvss": 4.9, "severity": "MEDIUM", "title": "MySQL Server privilege escalation via mysqldump component", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21245"}
+    ],
+    "8.0": [
+      {"id": "CVE-2024-20960", "cvss": 6.5, "severity": "MEDIUM", "title": "MySQL Server DoS via RAPID component in Oracle MySQL 8.0.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20960"},
+      {"id": "CVE-2023-22015", "cvss": 4.9, "severity": "MEDIUM", "title": "MySQL Server denial of service via Optimizer component", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22015"}
+    ],
+    "8.0.31": [
+      {"id": "CVE-2023-22015", "cvss": 4.9, "severity": "MEDIUM", "title": "MySQL Server denial of service via Optimizer component", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22015"}
+    ],
+    "8.0.32": [
+      {"id": "CVE-2024-20960", "cvss": 6.5, "severity": "MEDIUM", "title": "MySQL Server DoS via RAPID component in Oracle MySQL 8.0.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-20960"},
+      {"id": "CVE-2023-22015", "cvss": 4.9, "severity": "MEDIUM", "title": "MySQL Server denial of service via Optimizer component", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22015"}
+    ]
+  },
+  "nginx": {
+    "1.20": [
+      {"id": "CVE-2021-23017", "cvss": 7.7, "severity": "HIGH", "title": "Off-by-one error in DNS resolver in nginx before 1.20.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23017"}
+    ],
+    "1.20.0": [
+      {"id": "CVE-2021-23017", "cvss": 7.7, "severity": "HIGH", "title": "Off-by-one error in DNS resolver in nginx before 1.20.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-23017"}
+    ],
+    "1.20.1": [
+      {"id": "CVE-2022-41741", "cvss": 7.8, "severity": "HIGH", "title": "Memory corruption in nginx mp4 module via specially crafted mp4 file", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41741"},
+      {"id": "CVE-2022-41742", "cvss": 7.1, "severity": "HIGH", "title": "Memory disclosure in nginx mp4 module via specially crafted mp4 file", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41742"}
+    ],
+    "1.22": [
+      {"id": "CVE-2022-41741", "cvss": 7.8, "severity": "HIGH", "title": "Memory corruption in nginx mp4 module via specially crafted mp4 file", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41741"}
+    ],
+    "1.22.0": [
+      {"id": "CVE-2022-41741", "cvss": 7.8, "severity": "HIGH", "title": "Memory corruption in nginx mp4 module via specially crafted mp4 file", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41741"},
+      {"id": "CVE-2022-41742", "cvss": 7.1, "severity": "HIGH", "title": "Memory disclosure in nginx mp4 module via specially crafted mp4 file", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-41742"}
+    ]
+  },
+  "Node.js": {
+    "18.x": [
+      {"id": "CVE-2023-30581", "cvss": 7.5, "severity": "HIGH", "title": "mainModule.__proto__ bypass of policy mechanism in Node.js 18", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-30581"},
+      {"id": "CVE-2023-32002", "cvss": 9.8, "severity": "CRITICAL", "title": "Module.constructor callback allows policy bypass and arbitrary code execution in Node.js 18", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32002"}
+    ],
+    "20.x": [
+      {"id": "CVE-2023-32002", "cvss": 9.8, "severity": "CRITICAL", "title": "Module.constructor callback allows policy bypass and arbitrary code execution in Node.js 20", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-32002"},
+      {"id": "CVE-2024-22019", "cvss": 7.5, "severity": "HIGH", "title": "HTTP/1.1 request smuggling via Transfer-Encoding and Content-Length header confusion in Node.js 20", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-22019"}
+    ],
+    "21.x": [
+      {"id": "CVE-2024-22019", "cvss": 7.5, "severity": "HIGH", "title": "HTTP/1.1 request smuggling via Transfer-Encoding and Content-Length header confusion in Node.js 21", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-22019"}
+    ]
+  },
+  "OpenSSH": {
+    "7.0": [
+      {"id": "CVE-2016-6515", "cvss": 7.5, "severity": "HIGH", "title": "OpenSSH denial of service via long passwords in auth-passwd.c", "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6515"},
+      {"id": "CVE-2018-15473", "cvss": 5.3, "severity": "MEDIUM", "title": "OpenSSH username enumeration via auth2-none timing side-channel", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15473"}
+    ],
+    "7.1": [
+      {"id": "CVE-2016-6515", "cvss": 7.5, "severity": "HIGH", "title": "OpenSSH denial of service via long passwords in auth-passwd.c", "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6515"},
+      {"id": "CVE-2018-15473", "cvss": 5.3, "severity": "MEDIUM", "title": "OpenSSH username enumeration via auth2-none timing side-channel", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15473"}
+    ],
+    "7.2": [
+      {"id": "CVE-2016-6515", "cvss": 7.5, "severity": "HIGH", "title": "OpenSSH denial of service via long passwords in auth-passwd.c", "url": "https://nvd.nist.gov/vuln/detail/CVE-2016-6515"},
+      {"id": "CVE-2018-15473", "cvss": 5.3, "severity": "MEDIUM", "title": "OpenSSH username enumeration via auth2-none timing side-channel", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15473"}
+    ],
+    "7.4": [
+      {"id": "CVE-2018-15473", "cvss": 5.3, "severity": "MEDIUM", "title": "OpenSSH username enumeration via auth2-none timing side-channel", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15473"}
+    ],
+    "7.6": [
+      {"id": "CVE-2018-15473", "cvss": 5.3, "severity": "MEDIUM", "title": "OpenSSH username enumeration via auth2-none timing side-channel", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15473"}
+    ],
+    "7.9": [
+      {"id": "CVE-2018-15473", "cvss": 5.3, "severity": "MEDIUM", "title": "OpenSSH username enumeration via auth2-none timing side-channel", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-15473"}
+    ],
+    "8.0": [
+      {"id": "CVE-2021-28041", "cvss": 7.1, "severity": "HIGH", "title": "Double free in ssh-agent in OpenSSH 8.2-8.3 when PKCS#11 keys used", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28041"}
+    ],
+    "8.1": [
+      {"id": "CVE-2021-28041", "cvss": 7.1, "severity": "HIGH", "title": "Double free in ssh-agent in OpenSSH 8.2-8.3 when PKCS#11 keys used", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28041"}
+    ],
+    "8.2": [
+      {"id": "CVE-2021-28041", "cvss": 7.1, "severity": "HIGH", "title": "Double free in ssh-agent in OpenSSH 8.2-8.3 when PKCS#11 keys used", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-28041"}
+    ],
+    "8.9": [
+      {"id": "CVE-2023-38408", "cvss": 9.8, "severity": "CRITICAL", "title": "Remote code execution in OpenSSH ssh-agent via PKCS#11 provider", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"}
+    ],
+    "9.3": [
+      {"id": "CVE-2023-38408", "cvss": 9.8, "severity": "CRITICAL", "title": "Remote code execution in OpenSSH ssh-agent via PKCS#11 provider", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-38408"}
+    ],
+    "9.6": [
+      {"id": "CVE-2023-51385", "cvss": 6.5, "severity": "MEDIUM", "title": "OS command injection via shell metacharacters in hostname in OpenSSH before 9.6", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-51385"}
+    ],
+    "9.7": [
+      {"id": "CVE-2024-6387", "cvss": 8.1, "severity": "HIGH", "title": "regreSSHion: race condition in signal handler allows unauthenticated RCE on glibc Linux in OpenSSH 9.7", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-6387"}
+    ]
+  },
+  "OpenSSL": {
+    "3.0.0": [
+      {"id": "CVE-2022-0778", "cvss": 7.5, "severity": "HIGH", "title": "Infinite loop in BN_mod_sqrt() on crafted certificate causes DoS in OpenSSL 3.0.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0778"},
+      {"id": "CVE-2022-3602", "cvss": 7.5, "severity": "HIGH", "title": "Buffer overflow in punycode decoding in X.509 certificate verification in OpenSSL 3.0.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3602"},
+      {"id": "CVE-2022-3786", "cvss": 7.5, "severity": "HIGH", "title": "Buffer overrun in X.509 certificate verification email address field in OpenSSL 3.0.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3786"}
+    ],
+    "3.1": [
+      {"id": "CVE-2023-0464", "cvss": 7.5, "severity": "HIGH", "title": "Excessive resource use in certificate chain verification with policy constraints in OpenSSL 3.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0464"}
+    ],
+    "3.2": [
+      {"id": "CVE-2024-0727", "cvss": 5.5, "severity": "MEDIUM", "title": "NULL pointer dereference via malformed PKCS12 file causes application crash in OpenSSL 3.2", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0727"}
+    ]
+  },
+  "PHP": {
+    "7.1": [
+      {"id": "CVE-2019-11043", "cvss": 9.8, "severity": "CRITICAL", "title": "PHP-FPM underflow in env_path_info allows RCE via nginx", "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11043"}
+    ],
+    "7.2": [
+      {"id": "CVE-2019-11043", "cvss": 9.8, "severity": "CRITICAL", "title": "PHP-FPM underflow in env_path_info allows RCE via nginx", "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11043"}
+    ],
+    "7.3": [
+      {"id": "CVE-2019-11043", "cvss": 9.8, "severity": "CRITICAL", "title": "PHP-FPM underflow in env_path_info allows RCE via nginx", "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11043"}
+    ],
+    "7.4": [
+      {"id": "CVE-2019-11043", "cvss": 9.8, "severity": "CRITICAL", "title": "PHP-FPM underflow in env_path_info allows RCE via nginx", "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11043"}
+    ],
+    "8.0": [
+      {"id": "CVE-2022-31626", "cvss": 8.8, "severity": "HIGH", "title": "Heap buffer overflow in password_verify() in PHP 8.x before 8.1.7", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31626"},
+      {"id": "CVE-2023-0662", "cvss": 7.5, "severity": "HIGH", "title": "Excessive number of parts in HTTP form upload causes DoS in PHP 8.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0662"}
+    ],
+    "8.0.0": [
+      {"id": "CVE-2022-31626", "cvss": 8.8, "severity": "HIGH", "title": "Heap buffer overflow in password_verify() in PHP 8.x before 8.1.7", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31626"}
+    ],
+    "8.1": [
+      {"id": "CVE-2023-0662", "cvss": 7.5, "severity": "HIGH", "title": "Excessive number of parts in HTTP form upload causes DoS in PHP 8.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0662"}
+    ],
+    "8.1.0": [
+      {"id": "CVE-2022-31626", "cvss": 8.8, "severity": "HIGH", "title": "Heap buffer overflow in password_verify() in PHP 8.x before 8.1.7", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31626"},
+      {"id": "CVE-2023-0662", "cvss": 7.5, "severity": "HIGH", "title": "Excessive number of parts in HTTP form upload causes DoS in PHP 8.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-0662"}
+    ],
+    "8.3.0": [
+      {"id": "CVE-2024-2756", "cvss": 6.5, "severity": "MEDIUM", "title": "__Host-/__Secure- cookie bypass due to insufficient attribute validation in PHP 8.3", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-2756"}
+    ]
+  },
+  "PostgreSQL": {
+    "14": [
+      {"id": "CVE-2023-2454", "cvss": 7.2, "severity": "HIGH", "title": "PostgreSQL row security policies bypass by extension script", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2454"}
+    ],
+    "14.0": [
+      {"id": "CVE-2023-2454", "cvss": 7.2, "severity": "HIGH", "title": "PostgreSQL row security policies bypass by extension script", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2454"}
+    ],
+    "14.1": [
+      {"id": "CVE-2023-2454", "cvss": 7.2, "severity": "HIGH", "title": "PostgreSQL row security policies bypass by extension script", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2454"}
+    ],
+    "15": [
+      {"id": "CVE-2023-2454", "cvss": 7.2, "severity": "HIGH", "title": "PostgreSQL row security policies bypass by extension script", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2454"}
+    ],
+    "15.0": [
+      {"id": "CVE-2023-2454", "cvss": 7.2, "severity": "HIGH", "title": "PostgreSQL row security policies bypass by extension script", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-2454"}
+    ],
+    "16.0": [
+      {"id": "CVE-2024-0985", "cvss": 8.0, "severity": "HIGH", "title": "Late privilege drop in REFRESH MATERIALIZED VIEW CONCURRENTLY allows non-owner execution in PostgreSQL 16", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-0985"}
+    ]
+  },
+  "ProFTPD": {
+    "1.3.5": [
+      {"id": "CVE-2015-3306", "cvss": 10.0, "severity": "CRITICAL", "title": "mod_copy in ProFTPD 1.3.5 allows unauthenticated CPFR/CPTO arbitrary file copy RCE", "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-3306"}
+    ]
+  },
+  "Python pip": {
+    "21.0": [
+      {"id": "CVE-2021-3572", "cvss": 4.5, "severity": "MEDIUM", "title": "pip incorrectly handles unicode separators in VCS URLs allowing URL confusion", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-3572"}
+    ],
+    "23.0": [
+      {"id": "CVE-2023-5752", "cvss": 5.5, "severity": "MEDIUM", "title": "Mercurial VCS URL injection via revision parameter allows malicious code install in pip 23.x", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5752"}
+    ]
+  },
+  "Redis": {
+    "6.0": [
+      {"id": "CVE-2022-0543", "cvss": 10.0, "severity": "CRITICAL", "title": "Lua sandbox escape in Redis via package.loadlib allows RCE", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0543"}
+    ],
+    "6.2": [
+      {"id": "CVE-2022-0543", "cvss": 10.0, "severity": "CRITICAL", "title": "Lua sandbox escape in Redis via package.loadlib allows RCE", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0543"},
+      {"id": "CVE-2023-28856", "cvss": 6.5, "severity": "MEDIUM", "title": "SINTERCARD command integer overflow in Redis before 7.0.11", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28856"}
+    ],
+    "6.2.0": [
+      {"id": "CVE-2022-0543", "cvss": 10.0, "severity": "CRITICAL", "title": "Lua sandbox escape in Redis via package.loadlib allows RCE", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0543"}
+    ],
+    "7.0": [
+      {"id": "CVE-2023-28856", "cvss": 6.5, "severity": "MEDIUM", "title": "SINTERCARD command integer overflow in Redis before 7.0.11", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28856"}
+    ],
+    "7.0.0": [
+      {"id": "CVE-2023-28856", "cvss": 6.5, "severity": "MEDIUM", "title": "SINTERCARD command integer overflow in Redis before 7.0.11", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-28856"}
+    ],
+    "7.2.4": [
+      {"id": "CVE-2024-31449", "cvss": 7.0, "severity": "HIGH", "title": "Lua library commands allow stack overflow and potential RCE in Redis before 7.2.5", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-31449"}
+    ]
+  },
+  "Samba": {
+    "4.0": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.1": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.2": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.3": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.4": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.5": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.6": [
+      {"id": "CVE-2017-7494", "cvss": 10.0, "severity": "CRITICAL", "title": "SambaCry: Remote code execution from a writable share in Samba 3.5.0-4.6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2017-7494"}
+    ],
+    "4.17": [
+      {"id": "CVE-2022-38023", "cvss": 8.1, "severity": "HIGH", "title": "Netlogon RPC authentication bypass via weak MD4 hash in Samba 4.17", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-38023"}
+    ],
+    "4.20": [
+      {"id": "CVE-2023-42669", "cvss": 6.5, "severity": "MEDIUM", "title": "DoS in rpcecho server via infinite sleep in Samba AD DC 4.20", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-42669"}
+    ]
+  },
+  "Spring Framework": {
+    "5.3.17": [
+      {"id": "CVE-2022-22965", "cvss": 9.8, "severity": "CRITICAL", "title": "Spring4Shell: RCE via DataBinder on JDK 9+ with Tomcat as WAR deployment in Spring Framework 5.3.17", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-22965"}
+    ],
+    "5.3.18": [
+      {"id": "CVE-2022-22968", "cvss": 5.3, "severity": "MEDIUM", "title": "Spring MVC pattern parsing DoS via specially crafted URL path in Spring Framework 5.3.18", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-22968"}
+    ],
+    "6.0": [
+      {"id": "CVE-2023-20860", "cvss": 7.5, "severity": "HIGH", "title": "Security bypass via double wildcard patterns in Spring Security requestMatchers in Spring Framework 6.0", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-20860"}
+    ],
+    "6.1": [
+      {"id": "CVE-2024-22243", "cvss": 8.1, "severity": "HIGH", "title": "Open redirect and SSRF via UriComponentsBuilder URL parsing in Spring Framework 6.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-22243"}
+    ]
+  },
+  "vsftpd": {
+    "2.3.4": [
+      {"id": "CVE-2011-2523", "cvss": 10.0, "severity": "CRITICAL", "title": "vsftpd 2.3.4 backdoor via smiley face username :) allows RCE on port 6200", "url": "https://nvd.nist.gov/vuln/detail/CVE-2011-2523"}
+    ]
+  },
+  "WordPress": {
+    "6.0": [
+      {"id": "CVE-2022-3590", "cvss": 5.9, "severity": "MEDIUM", "title": "WordPress SSRF via pingbacks in WordPress core versions before 6.0.3", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3590"},
+      {"id": "CVE-2022-43497", "cvss": 6.1, "severity": "MEDIUM", "title": "XSS vulnerability in WordPress post embed link in versions before 6.0.3", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-43497"}
+    ],
+    "6.0.1": [
+      {"id": "CVE-2022-3590", "cvss": 5.9, "severity": "MEDIUM", "title": "WordPress SSRF via pingbacks in WordPress core versions before 6.0.3", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-3590"}
+    ],
+    "6.1": [
+      {"id": "CVE-2023-22622", "cvss": 5.3, "severity": "MEDIUM", "title": "WordPress core unauthenticated blind SSRF via DNS rebinding in versions before 6.1.2", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22622"}
+    ],
+    "6.2": [
+      {"id": "CVE-2023-22622", "cvss": 5.3, "severity": "MEDIUM", "title": "WordPress core unauthenticated blind SSRF via DNS rebinding in versions before 6.1.2", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-22622"}
+    ],
+    "6.4": [
+      {"id": "CVE-2023-5561", "cvss": 5.3, "severity": "MEDIUM", "title": "Username enumeration via timing discrepancy in login error responses in WordPress 6.4", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-5561"}
+    ],
+    "6.5": [
+      {"id": "CVE-2024-4439", "cvss": 7.2, "severity": "HIGH", "title": "Stored XSS via Avatar block user attributes in WordPress 6.5.0 and 6.5.1", "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-4439"}
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+# --- Internal spec (keep local only) ---
+IronStrike_Spec_Final.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+wheels/
+*.whl
+MANIFEST
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# --- IronStrike scan output ---
+reports/
+
+# --- IronStrike config (contains API keys) ---
+~/.ironstrike/
+
+# --- Exploit-DB CSV index (large, downloaded by setup) ---
+wordlists/exploitdb/files_exploits.csv
+wordlists/exploitdb/files_shellcodes.csv
+
+# --- IDE ---
+.vscode/
+.idea/
+*.iml
+*.suo
+*.user
+*.userprefs
+.project
+.classpath
+.settings/
+
+# --- OS ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V2
+.Trashes
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+*.out
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
